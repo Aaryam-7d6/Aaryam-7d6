@@ -63,7 +63,7 @@ meets consciousness, where engineering meets philosophy.
 <!-- · LangChain · FAISS -->
 **Web** — Flask · MongoDB · MySQL · Streamlit · FastAPI
 
-**Systems & Security** — Linux · WSL · Kali · Docker · Git · Termux · n8n · basic AWS/GCP/OCI
+**Systems & Security** — Linux aka GNU+Linux or GNU/Linux · WSL · Docker · Git · Termux · n8n · basic AWS/GCP/OCI
 
 ---
 <!--
