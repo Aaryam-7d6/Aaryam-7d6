@@ -1,4 +1,4 @@
-<h1 align="center">|| ॐ ||</h1>
+<!-- <h1 align="center">|| ॐ ||</h1> -->
 
 <h2 align="center">Aarya R. Thakar</h2>
 
@@ -145,4 +145,4 @@ I'm in my final year, actively looking for roles, research collaborations, or in
 ---
 -->
 
-<p align="center">|| ॐ ||</p>
+<!-- <p align="center">|| ॐ ||</p> -->
